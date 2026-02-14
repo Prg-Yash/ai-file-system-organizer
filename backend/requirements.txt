@@ -1,0 +1,9 @@
+watchdog
+pymupdf
+python-docx
+pillow
+sentence-transformers
+scikit-learn 
+numpy
+open-clip-torch
+chromadb
